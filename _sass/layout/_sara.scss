@@ -6,8 +6,8 @@
 $sp-accent: #66023C;
 $sp-ink:    #1f1f1f;
 $sp-muted:  #555555;
-$sp-line:   #A9B9A2;
-$sp-bg:     #CDD8C8;
+$sp-line:   #AFC8A0;
+$sp-bg:     #CFE3C1;
 $sp-serif:  'Source Serif 4', Georgia, serif;
 $sp-sans:   'Source Sans 3', system-ui, -apple-system, sans-serif;
 
@@ -41,12 +41,12 @@ h1, h2, h3, h4, .page__title, .archive__item-title, .author__name {
 .masthead__menu-item a, .greedy-nav a { color: $sp-ink; }
 .greedy-nav .site-title, .masthead__menu-home-item a { font-family: $sp-serif; font-weight: 700; }
 
-/* headshot: fixed-size circle, no effects */
+/* headshot: fixed-size arch, no shadow, doesn't change with window size */
 .author__avatar img {
   width: 175px !important;
-  height: 175px !important;
+  height: 219px !important;
   max-width: 175px !important;
-  border-radius: 50% !important;
+  border-radius: 999px 999px 14px 14px !important;
   object-fit: cover;
   border: none;
   box-shadow: none;
