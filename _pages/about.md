@@ -14,10 +14,10 @@ I'm a PhD student in Ecology, Behavior & Evolution at Boston University, working
 My dissertation spans evolutionary genomics, developmental biology, and behavioral ecology. I'm also a Teaching Fellow at BU, a mentor to undergraduate researchers, and a science communicator pursuing BU's Graduate Certificate in Civic Science Communication.
 
 <div class="sp-doors">
-  <a class="sp-door" href="/research/"><span class="sp-door-label">Research</span><span>Spots, stripes, and shine: what I study and why</span></a>
-  <a class="sp-door" href="/publications/"><span class="sp-door-label">Publications &amp; Talks</span><span>Papers, posters, and presentations</span></a>
-  <a class="sp-door" href="/portfolio/"><span class="sp-door-label">Sci-Comm</span><span>Writing, slide decks, podcast, illustration</span></a>
-  <a class="sp-door" href="/grant-writing/"><span class="sp-door-label">Grant Writing</span><span>Guides and annotated examples from my applications</span></a>
+  <a class="sp-door" href="{{ site.baseurl }}/research/"><span class="sp-door-label">Research</span><span>Spots, stripes, and shine: what I study and why</span></a>
+  <a class="sp-door" href="{{ site.baseurl }}/publications/"><span class="sp-door-label">Publications &amp; Talks</span><span>Papers, posters, and presentations</span></a>
+  <a class="sp-door" href="{{ site.baseurl }}/portfolio/"><span class="sp-door-label">Sci-Comm</span><span>Writing, slide decks, podcast, illustration</span></a>
+  <a class="sp-door" href="{{ site.baseurl }}/grant-writing/"><span class="sp-door-label">Grant Writing</span><span>Guides and annotated examples from my applications</span></a>
 </div>
 
 [Optional: one line of news, e.g. "Spring 2027: preparing for qualifying exams and summer fieldwork in Panama."]

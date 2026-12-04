@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<a class="sp-button" href="/files/Parker_CV.pdf">Download full CV (PDF)</a>
+<a class="sp-button" href="{{ site.baseurl }}/files/Parker_CV.pdf">Download full CV (PDF)</a>
 
 Education
 ======

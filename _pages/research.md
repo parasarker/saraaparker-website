@@ -25,7 +25,7 @@ My first dissertation chapter, published in the *Journal of Insect Behavior*, te
 [Figure: photo of a *C. alternans* mating pair]
 
 ## Methods
-Whole-genome sequencing, variant calling, GWAS, linkage disequilibrium and population structure analysis, controlled breeding designs, image-based phenotyping, and fieldwork in Massachusetts and Panama. Analysis pipelines are on my [Code](/code/) page.
+Whole-genome sequencing, variant calling, GWAS, linkage disequilibrium and population structure analysis, controlled breeding designs, image-based phenotyping, and fieldwork in Massachusetts and Panama. Analysis pipelines are on my [Code]({{ site.baseurl }}/code/) page.
 
 ## Earlier research
 Before beetles, I studied dragonfly diversity in the Allegheny National Forest, annotated gustatory receptor genes in *Culex* mosquitoes, and worked on the *Mimulus* resurrection study of plant responses to megadrought at the University of Pittsburgh.
