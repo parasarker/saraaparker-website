@@ -6,14 +6,15 @@
 $sp-accent: #66023C;
 $sp-ink:    #1f1f1f;
 $sp-muted:  #555555;
-$sp-line:   #e3e3e3;
+$sp-line:   #d6e3d3;
+$sp-bg:     #F2F7EE;
 $sp-serif:  'Source Serif 4', Georgia, serif;
 $sp-sans:   'Source Sans 3', system-ui, -apple-system, sans-serif;
 
 :root, html[data-theme="dark"] {
   --global-base-color: #{$sp-accent};
-  --global-bg-color: #ffffff;
-  --global-footer-bg-color: #f6f6f6;
+  --global-bg-color: #{$sp-bg};
+  --global-footer-bg-color: #{mix(#000, $sp-bg, 4%)};
   --global-border-color: #{$sp-line};
   --global-dark-border-color: #cccccc;
   --global-link-color: #{$sp-accent};
@@ -26,7 +27,7 @@ $sp-sans:   'Source Sans 3', system-ui, -apple-system, sans-serif;
   --global-thead-color: #f6f6f6;
 }
 
-html, body { font-family: $sp-sans; color: $sp-ink; background: #fff; }
+html, body { font-family: $sp-sans; color: $sp-ink; background: $sp-bg; }
 
 h1, h2, h3, h4, .page__title, .archive__item-title, .author__name {
   font-family: $sp-serif;
@@ -35,8 +36,8 @@ h1, h2, h3, h4, .page__title, .archive__item-title, .author__name {
 .page__title { font-weight: 700; }
 
 /* masthead */
-.masthead { background: #fff; border-bottom: 1px solid $sp-line; }
-.greedy-nav { background: #fff; }
+.masthead { background: $sp-bg; border-bottom: 1px solid $sp-line; }
+.greedy-nav { background: $sp-bg; }
 .masthead__menu-item a, .greedy-nav a { color: $sp-ink; }
 .greedy-nav .site-title, .masthead__menu-home-item a { font-family: $sp-serif; font-weight: 700; }
 
