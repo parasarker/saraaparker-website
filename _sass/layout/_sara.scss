@@ -41,14 +41,17 @@ h1, h2, h3, h4, .page__title, .archive__item-title, .author__name {
 .masthead__menu-item a, .greedy-nav a { color: $sp-ink; }
 .greedy-nav .site-title, .masthead__menu-home-item a { font-family: $sp-serif; font-weight: 700; }
 
-/* headshot: fixed-size arch, no shadow, doesn't change with window size */
+/* headshot: arch that keeps its shape and fits the sidebar column */
 .author__avatar img {
-  width: 175px !important;
-  height: 219px !important;
+  display: block;
+  width: 100% !important;
   max-width: 175px !important;
+  height: auto !important;
+  aspect-ratio: 4 / 5;
   border-radius: 999px 999px 14px 14px !important;
   object-fit: cover;
-  border: none;
+  padding: 0 !important;
+  border: none !important;
   box-shadow: none;
 }
 
