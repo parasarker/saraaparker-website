@@ -1,0 +1,16 @@
+---
+layout: archive
+title: "Science Communication"
+permalink: /portfolio/
+author_profile: true
+---
+
+{% include base_path %}
+
+<p class="sp-tagline">I write, design, and talk about science for people who do not do it for a living.</p>
+
+
+{% for post in site.portfolio %}
+  {% include archive-single.html %}
+{% endfor %}
+

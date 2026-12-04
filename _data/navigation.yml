@@ -1,0 +1,18 @@
+# Top menu, in order.
+main:
+  - title: "Research"
+    url: /research/
+  - title: "Publications & Talks"
+    url: /publications/
+  - title: "Sci-Comm"
+    url: /portfolio/
+  - title: "Grant Writing"
+    url: /grant-writing/
+  - title: "Teaching"
+    url: /teaching/
+  - title: "People"
+    url: /people/
+  - title: "Code"
+    url: /code/
+  - title: "CV"
+    url: /cv/
