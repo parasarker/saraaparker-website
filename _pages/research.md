@@ -25,3 +25,11 @@ In *Chelymorpha alternans*, I study whether color shapes mate choice and reprodu
   <img src="{{ site.baseurl }}/images/research/calternans-life-cycle.jpg" alt="The life cycle of Chelymorpha alternans on its morning glory host plant, from eggs and larvae to adults of several color morphs">
   <figcaption>The life cycle of <i>C. alternans</i> on its morning glory host plant, from my StoryMap project.</figcaption>
 </figure>
+
+## Previous research
+
+**Plant responses to drought, University of Pittsburgh (2023–2024).** As a research technician in Dr. Tia-Lynn Ashman's lab, I worked on a resurrection experiment comparing ancestral and descendant *Mimulus guttatus* populations to understand reproductive responses to megadrought, alongside plant–pollinator experiments with duckweeds, honeybees, and bumblebees.
+
+**Mosquito chemosensory genomics, University of Maryland (summer 2023).** Through the SOARE program in Dr. Megan Fritz's lab, I manually annotated gustatory receptor genes in the *Culex quinquefasciatus* genome and analyzed their evolutionary relationships across insects, work that contributed to a 2026 paper in *Genomics* on candidate genes for host preference.
+
+**Freshwater insect ecology, Chatham University (2022–2024).** My first research experience, with Dr. Ryan Utz, was surveying stream dragonfly nymphs across the Allegheny National Forest, which became a decadal comparison of Odonata assemblages published in the *International Journal of Odonatology*. I also contributed to plant ecology, moth, and monarch monitoring projects.
