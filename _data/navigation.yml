@@ -3,3 +3,5 @@ main:
     url: /research/
   - title: "Publications & Talks"
     url: /publications/
+  - title: "CV"
+    url: /cv/
