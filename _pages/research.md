@@ -10,7 +10,7 @@ Tortoise beetles (Cassidinae) vary dramatically in pigment-based color, structur
 ## Chapter 1: Mating and color
 *How does mating behavior maintain color variation in* Chelymorpha alternans*?*
 
-Using behavioral trials with beetles from Gamboa, Panamá, I compared courtship in pairs of the same versus different color morphs. Beetles mated randomly with respect to color, and mating success was instead tied to a greater diversity of courtship behaviors. Unexpectedly, same-morph pairs copulated about eight times longer than mixed pairs, suggesting that sexual selection may act cryptically, after mating begins. [Read the paper](https://doi.org/10.1007/s10905-026-09913-5).
+Using behavioral trials with beetles from Gamboa, Panamá, I compared courtship in pairs of the same versus different color morphs. Beetles mated randomly with respect to color, and mating success was instead tied to a greater diversity of courtship behaviors. Unexpectedly, same-morph pairs copulated about eight times longer than mixed pairs, suggesting that sexual selection may act cryptically, after mating begins. Longer copulation may also be a form of reproductive compensation: offspring of same-morph pairs survive less often, so these pairs may invest more in each mating to make up for it. [Read the paper](https://doi.org/10.1007/s10905-026-09913-5).
 
 <figure class="sp-figure sp-figure--small">
   <img src="{{ site.baseurl }}/images/research/calternans-mating-duration.png" alt="Box plot showing that assortative (same-morph) pairs mated far longer than disassortative pairs">
