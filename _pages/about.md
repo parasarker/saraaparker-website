@@ -9,7 +9,7 @@ redirect_from:
 
 I'm a PhD student in Ecology, Behavior & Evolution at Boston University in Dr. Lynette Strickland's Cassidine Ecology and Evolutionary Genomics Lab. I study the genomic, developmental, and behavioral mechanisms that generate color and pattern diversity in tortoise beetles, combining fieldwork, genomics, and quantitative analysis.
 
-Beyond my doctorate, I hope to lead an independent research program investigating nature's most extravagant and conspicuous phenotypes, from vivid color to the dazzling diversity of sex and courtship across invertebrates, while empowering mentees and collaborators to ask bold, unorthodox questions of their own.
+Beyond my doctorate, I hope to lead an independent research program investigating nature's most extravagant and conspicuous phenotypes, from vivid color to the dazzling diversity of sex and courtship across invertebrates, while empowering mentees and collaborators to ask bold questions of their own.
 
 <div class="sp-gallery">
   <a href="{{ site.baseurl }}/images/gallery/field-collecting.jpg" data-caption="Collecting beetles in the field. Photo by Zuzu Jansen."><img src="{{ site.baseurl }}/images/gallery/field-collecting-thumb.jpg" alt="Sara crouching in tall greenery collecting beetles into a tube" loading="lazy"></a>
