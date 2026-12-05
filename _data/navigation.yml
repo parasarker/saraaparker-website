@@ -3,5 +3,7 @@ main:
     url: /research/
   - title: "Publications & Talks"
     url: /publications/
+  - title: "Sci-Comm"
+    url: /scicomm/
   - title: "CV"
     url: /cv/
