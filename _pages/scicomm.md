@@ -7,6 +7,26 @@ author_profile: true
 
 I love helping people see the wonder I see in the natural world. Here's some of the writing and digital media I've made along the way.
 
+## Video
+
+**Living Jewels: The Colors Behind Tortoise Beetles** (2026)
+
+<div class="sp-yt" data-id="5Aef-lqdsog">
+  <button type="button" aria-label="Play Living Jewels video">
+    <img src="{{ site.baseurl }}/images/scicomm/living-jewels-thumb.jpg" alt="Sara searching leaves for tortoise beetles in a green, wooded field site">
+    <span class="sp-video-play" aria-hidden="true">▶</span>
+  </button>
+</div>
+<p><small>Photo by Zuzu Jansen.</small></p>
+
+<script>
+document.querySelectorAll('.sp-yt').forEach(function (el) {
+  el.querySelector('button').addEventListener('click', function () {
+    el.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + el.dataset.id + '?autoplay=1&rel=0" title="Living Jewels video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+  });
+});
+</script>
+
 ## Illustration
 
 <div class="sp-morphs">
@@ -27,19 +47,17 @@ An interactive, image-rich StoryMap that follows a tortoise beetle through its l
 </div>
 <p><small>Click the arrows to walk through the story, or <a href="https://uploads.knightlab.com/storymapjs/b526a9d28360a64ffaac9609f25ee3df/chelymorpha-alternans/index.html" target="_blank" rel="noopener">open it full screen</a>.</small></p>
 
-## Video
-
-**Living Jewels: The Colors Behind Tortoise Beetles** (2026)
-
-<a class="sp-video" href="https://www.youtube.com/watch?v=5Aef-lqdsog" target="_blank" rel="noopener">
-  <img src="{{ site.baseurl }}/images/scicomm/living-jewels-thumb.jpg" alt="Sara searching leaves for tortoise beetles in a green, wooded field site">
-  <span class="sp-video-play" aria-hidden="true">▶</span>
-</a>
-<p><small>Watch on YouTube. Photo by Zuzu Jansen.</small></p>
-
 ## Writing
 
-<ul class="sp-citations">
-  <li><b>Parker, S. A.</b> (2024). Does this field work make me look fat? Body image in ecological field work. <i>American Entomologist</i>, 70(2), 9–10. <a href="https://doi.org/10.1093/ae/tmae030" target="_blank" rel="noopener">doi.org/10.1093/ae/tmae030</a></li>
-  <li><b>Parker, S. A.</b> (2022). Chatham's Falk School debuts Rachel Carson Visiting Scholar series. <i>Communiqué</i>, Chatham University. <a href="https://chathamcommunique.com/8412/news/chathams-falk-school-debuts-rachel-carson-visiting-scholar-series" target="_blank" rel="noopener">Read it</a></li>
-</ul>
+<div class="sp-cards">
+  <a class="sp-card" href="https://doi.org/10.1093/ae/tmae030" target="_blank" rel="noopener">
+    <span class="sp-card-kicker"><i>American Entomologist</i> · 2024</span>
+    <span class="sp-card-title">Does this field work make me look fat?</span>
+    <span class="sp-card-blurb">Body image in ecological field work, for the Entomology for All column.</span>
+  </a>
+  <a class="sp-card" href="https://chathamcommunique.com/8412/news/chathams-falk-school-debuts-rachel-carson-visiting-scholar-series" target="_blank" rel="noopener">
+    <span class="sp-card-kicker"><i>Communiqué</i>, Chatham University · 2022</span>
+    <span class="sp-card-title">Chatham's Falk School debuts Rachel Carson Visiting Scholar series</span>
+    <span class="sp-card-blurb">News coverage of the program's launch, with my photos.</span>
+  </a>
+</div>
