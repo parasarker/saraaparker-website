@@ -12,7 +12,10 @@ Tortoise beetles (Cassidinae) vary dramatically in pigment-based color, structur
 
 Using behavioral trials with beetles from Gamboa, Panamá, I compared courtship in pairs of the same versus different color morphs. Beetles mated randomly with respect to color, and mating success was instead tied to a greater diversity of courtship behaviors. Unexpectedly, same-morph pairs copulated about eight times longer than mixed pairs, suggesting that sexual selection may act cryptically, after mating begins. [Read the paper]({{ site.baseurl }}/publications/).
 
-<!-- FIGURE: paper figure goes here -->
+<figure class="sp-figure">
+  <img src="{{ site.baseurl }}/images/research/calternans-mating-duration.png" alt="Box plot showing that assortative (same-morph) pairs mated far longer than disassortative pairs">
+  <figcaption>Mating duration in assortative (same-morph) versus disassortative (mixed-morph) pairs of <i>C. alternans</i>. From Parker et al. (2026), <i>Journal of Insect Behavior</i>.</figcaption>
+</figure>
 
 ## Chapter 2: The genomic architecture of color
 *What genes underlie pigment and structural color in* Deloyala guttata*?*
