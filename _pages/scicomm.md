@@ -5,7 +5,7 @@ permalink: /scicomm/
 author_profile: true
 ---
 
-I love helping people see what I see in the natural world. Here's some of the writing, illustration, audio, and digital storytelling I've made along the way.
+I love helping people see the wonder I see in the natural world. Here's some of the writing and digital media I've made along the way.
 
 ## Illustration
 
@@ -40,6 +40,6 @@ An interactive, image-rich StoryMap that follows a tortoise beetle through its l
 ## Writing
 
 <ul class="sp-citations">
-  <li><b>Parker, S. A.</b> (2024). Does this field work make me look fat? Body image in ecological field work. <i>American Entomologist</i>.</li>
-  <li><b>Parker, S. A.</b> (2022). Chatham's Falk School debuts Rachel Carson Visiting Scholar series. <i>Communiqué</i>, Chatham University.</li>
+  <li><b>Parker, S. A.</b> (2024). Does this field work make me look fat? Body image in ecological field work. <i>American Entomologist</i>, 70(2), 9–10. <a href="https://doi.org/10.1093/ae/tmae030" target="_blank" rel="noopener">doi.org/10.1093/ae/tmae030</a></li>
+  <li><b>Parker, S. A.</b> (2022). Chatham's Falk School debuts Rachel Carson Visiting Scholar series. <i>Communiqué</i>, Chatham University. <a href="https://chathamcommunique.com/8412/news/chathams-falk-school-debuts-rachel-carson-visiting-scholar-series" target="_blank" rel="noopener">Read it</a></li>
 </ul>

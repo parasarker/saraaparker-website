@@ -11,7 +11,7 @@ author_profile: true
 <h2>{{ category[1].title }}</h2>
 <ul class="sp-citations">
   {% for post in items %}
-  <li>{{ post.citation }}</li>
+  <li>{{ post.citation }}{% if post.paperurl %} <a href="{{ post.paperurl }}" target="_blank" rel="noopener">{{ post.paperurl | remove: "https://" }}</a>{% endif %}</li>
   {% endfor %}
 </ul>
   {% endif %}

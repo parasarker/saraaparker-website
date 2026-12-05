@@ -6,6 +6,7 @@ permalink: /publication/calternans-extended-copulation
 date: 2026-07-01
 venue: 'Journal of Insect Behavior'
 excerpt: ''
+paperurl: 'https://doi.org/10.1007/s10905-026-09913-5'
 citation: '<b>Parker, S. A.</b>, Howard, K., Gallagher, M. S., &amp; Strickland, L. R. (2026). Extended copulation in assortative mating: Insights into mating behavior in <i>Chelymorpha alternans</i>. <i>Journal of Insect Behavior</i>.'
 ---
 
