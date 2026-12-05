@@ -3,6 +3,7 @@ layout: single
 title: "Science Communication"
 permalink: /scicomm/
 author_profile: true
+description: "Science communication by Sara A. Parker: a tortoise beetle video, scientific illustration, an interactive StoryMap, and writing for broad audiences."
 ---
 
 I love helping people see the wonder I see in the natural world. Here's some of the writing and digital media I've made along the way.

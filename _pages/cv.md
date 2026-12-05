@@ -3,6 +3,8 @@ layout: single
 title: "CV"
 permalink: /cv/
 author_profile: true
+seo_title: "CV - Sara A. Parker"
+description: "Curriculum vitae of Sara A. Parker, PhD student in Ecology, Behavior & Evolution at Boston University. View or download the PDF."
 ---
 
 <p><a class="btn btn--primary" href="{{ site.baseurl }}/files/Sara_A_Parker_CV.pdf?v={{ site.time | date: "%s" }}">Download CV (PDF)</a></p>

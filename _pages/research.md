@@ -3,6 +3,7 @@ layout: single
 title: "Research"
 permalink: /research/
 author_profile: true
+description: "Research by Sara A. Parker on how color variation in tortoise beetles arises and persists, from mating behavior to genome-wide association and development."
 ---
 
 Tortoise beetles (Cassidinae) vary dramatically in pigment-based color, structural color, and pattern, sometimes within a single species. My dissertation asks how those differences arise and why they persist, connecting genomics, development, and behavior.

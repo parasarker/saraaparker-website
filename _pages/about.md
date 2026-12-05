@@ -5,6 +5,8 @@ author_profile: true
 redirect_from:
   - /about/
   - /about.html
+seo_title: "Sara A. Parker | PhD Student in Ecology, Behavior & Evolution"
+description: "Sara A. Parker is a PhD student at Boston University studying the genomics, development, and behavior behind color diversity in tortoise beetles."
 ---
 
 I'm a PhD student in Ecology, Behavior & Evolution at Boston University in Dr. Lynette Strickland's Cassidine Ecology and Evolutionary Genomics Lab. I study the genomic, developmental, and behavioral mechanisms that generate color and pattern diversity in tortoise beetles, combining fieldwork, genomics, and quantitative analysis.

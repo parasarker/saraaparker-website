@@ -8,7 +8,9 @@
   {% assign canonical_url = page.url | replace: "/index.html", "/" | prepend: seo_url %}
 {% endif %}
 
-{% if page.title %}
+{% if page.seo_title %}
+  {% assign seo_title = page.seo_title %}
+{% elsif page.title %}
   {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
 {% endif %}
 {% if seo_title %}
@@ -73,7 +75,7 @@ Twitter username (site.twitter.username), matching upstream behavior.
 {% endcomment %}
 {% if site.twitter.username %}
   <meta name="twitter:site" content="@{{ site.twitter.username | replace: "@", "" }}">
-  <meta name="twitter:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
+  <meta name="twitter:title" content="{{ seo_title | default: site.title }}">
   <meta name="twitter:description" content="{{ seo_description }}">
   {% if canonical_url %}
     <meta name="twitter:url" content="{{ canonical_url }}">
@@ -106,11 +108,7 @@ Twitter username (site.twitter.username), matching upstream behavior.
   <link rel="next" href="{{ paginator.next_page_path | prepend: seo_url }}">
 {% endif %}
 
-{% if site.social %}
-  <script type="application/ld+json">
-    {
-      "@context" : "http://schema.org",
-      "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
+",
       "name" : {{ site.social.name | default: site.name | append: "" | jsonify | replace: "<", '\u003c' }},
       "url" : {{ seo_url | jsonify }},
       "sameAs" : {{ site.social.links | jsonify }}
@@ -134,16 +132,10 @@ Twitter username (site.twitter.username), matching upstream behavior.
 {% comment %} Open Graph protocol data (https://ogp.me/), used by social media {% endcomment %}
 <meta property="og:locale" content="{{ site.locale | default: "en" }}">
 <meta property="og:site_name" content="{{ site.title }}"> 
-<meta property="og:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
-{% if page.date %}
-  <meta property="og:type" content="article">
-{% endif %}
+<meta property="og:title" content="{{ seo_title | default: site.title }}">
 {% comment %} og:description comes from the page excerpt, or falls back to site.og_description; it is not emitted otherwise. {% endcomment %}
-{% if page.excerpt %}
-  <meta property="og:description" name="description" content="{{ seo_description }}">
-{% elsif site.og_description %}
-  <meta property="og:description" name="description" content="{{ site.og_description }}">
-{% endif %}
+<meta property="og:description" content="{{ seo_description }}">
+<meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
 {% if canonical_url %}
   <meta property="og:url" content="{{ canonical_url }}">
 {% endif %}
@@ -156,13 +148,27 @@ Twitter username (site.twitter.username), matching upstream behavior.
   {% endif %}
 {% endif %}
 
-{% if site.og_image %}
+{% if page.url == "/" %}
   <script type="application/ld+json">
     {
-      "@context": "http://schema.org",
-      "@type": "Organization",
-      "url": {{ seo_url | jsonify }},
-      "logo": {{ site.og_image | prepend: "/images/" | prepend: base_path | jsonify }}
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Sara A. Parker",
+      "alternateName": ["Sara Parker", "Sara Alexis Parker"],
+      "url": "https://saraaparker.com/",
+      "image": "https://saraaparker.com/images/profile.png",
+      "jobTitle": "PhD Student in Ecology, Behavior & Evolution",
+      "description": {{ site.description | jsonify }},
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "Boston University", "department": "Department of Biology" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Chatham University" },
+      "knowsAbout": ["Evolutionary biology", "Entomology", "Tortoise beetles", "Coloration", "Genomics", "Behavioral ecology", "Science communication"],
+      "sameAs": [
+        {{ site.author.googlescholar | jsonify }},
+        {{ site.author.orcid | jsonify }},
+        {{ site.author.researchgate | jsonify }},
+        "https://www.linkedin.com/in/{{ site.author.linkedin }}/",
+        "https://github.com/{{ site.author.github }}"
+      ]
     }
   </script>
 {% endif %}
