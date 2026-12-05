@@ -6,6 +6,26 @@
       caption: "Evolution 2026, Cleveland, OH"
       image: evolution2026-poster.jpg
       file: /files/Parker_Evolution2026_poster.pdf
-- title: Class presentations
-  intro: "Examples of how I design presentations, mostly from paper discussions in graduate courses."
-  items: []
+- title: Talks & class presentations
+  intro: "Examples of how I translate scientific studies into engaging, accessible presentations."
+  items:
+    - title: "Tortoise beetles over the rainbow"
+      caption: "Chalk talk on my dissertation research, BU Biology, January 2026"
+      image: chalk-talk-2026.jpg
+      file: /files/portfolio/chalk-talk-2026.pdf
+    - title: "The compact body plan of tardigrades"
+      caption: "Paper presentation (Smith et al. 2016), Evolution & Development, spring 2026"
+      image: evodevo-tardigrades.jpg
+      file: /files/portfolio/evodevo-tardigrades.pdf
+    - title: "Life history and hippo skull ontogeny"
+      caption: "Paper presentation (Fidalgo et al.), Evolution & Development, spring 2026"
+      image: evodevo-hippo-skulls.jpg
+      file: /files/portfolio/evodevo-hippo-skulls.pdf
+    - title: "Mating competition among females"
+      caption: "Paper presentation (Pärssinen et al. 2024), Diversity of Sex, fall 2025"
+      image: divsex-bush-crickets.jpg
+      file: /files/portfolio/divsex-bush-crickets.pdf
+    - title: "Prosociality and cooperation in marmosets"
+      caption: "Paper presentation (Martin et al.), Diversity of Sex, fall 2025"
+      image: divsex-marmosets.jpg
+      file: /files/portfolio/divsex-marmosets.pdf
