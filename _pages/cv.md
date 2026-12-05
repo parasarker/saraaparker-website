@@ -5,8 +5,8 @@ permalink: /cv/
 author_profile: true
 ---
 
-<p><a class="btn btn--primary" href="{{ site.baseurl }}/files/Sara_A_Parker_CV.pdf">Download CV (PDF)</a></p>
+<p><a class="btn btn--primary" href="{{ site.baseurl }}/files/Sara_A_Parker_CV.pdf?v={{ site.time | date: "%s" }}">Download CV (PDF)</a></p>
 
-<object class="sp-cv" data="{{ site.baseurl }}/files/Sara_A_Parker_CV.pdf" type="application/pdf">
-  <p>Your browser can't display the PDF here. <a href="{{ site.baseurl }}/files/Sara_A_Parker_CV.pdf">Download it instead.</a></p>
+<object class="sp-cv" data="{{ site.baseurl }}/files/Sara_A_Parker_CV.pdf?v={{ site.time | date: "%s" }}" type="application/pdf">
+  <p>Your browser can't display the PDF here. <a href="{{ site.baseurl }}/files/Sara_A_Parker_CV.pdf?v={{ site.time | date: "%s" }}">Download it instead.</a></p>
 </object>
