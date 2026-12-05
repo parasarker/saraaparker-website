@@ -22,9 +22,10 @@ I love helping people see what I see in the natural world. Here's some of the wr
 **StoryMap: the life of *Chelymorpha alternans***
 An interactive, image-rich StoryMap that follows a tortoise beetle through its life cycle on its morning glory host plant.
 
-<figure class="sp-figure">
-  <a href="https://github.com/parasarker/CAlt_StoryMap"><img src="{{ site.baseurl }}/images/research/calternans-life-cycle.jpg" alt="The life cycle of Chelymorpha alternans on its morning glory host plant"></a>
-</figure>
+<div class="sp-storymap">
+  <iframe src="https://uploads.knightlab.com/storymapjs/b526a9d28360a64ffaac9609f25ee3df/chelymorpha-alternans/index.html" title="StoryMap: the life of Chelymorpha alternans" frameborder="0" allowfullscreen loading="lazy"></iframe>
+</div>
+<p><small>Click the arrows to walk through the story, or <a href="https://uploads.knightlab.com/storymapjs/b526a9d28360a64ffaac9609f25ee3df/chelymorpha-alternans/index.html" target="_blank" rel="noopener">open it full screen</a>.</small></p>
 
 ## Video
 
