@@ -20,7 +20,7 @@ Using behavioral trials with beetles from Gamboa, Panamá, I compared courtship 
 ## Chapter 2: The genomic architecture of color
 *What genes underlie pigment and structural color in* Deloyala guttata*?*
 
-I am running a genome-wide association study with whole-genome sequencing of beetles collected along an urban-to-rural gradient in Massachusetts, paired with standardized imaging and automated color-pattern analysis. Preliminary results point to several genomic regions associated with color, and controlled crosses suggest that black versus brown pigmentation is governed by a single major locus, while metallic mottling is more complex.
+I am running a genome-wide association study with whole-genome sequencing of beetles collected along an urban-to-rural gradient in Massachusetts, paired with standardized imaging and automated color-pattern analysis. Preliminary results point to several genomic regions associated with color, and controlled crosses suggest that black versus brown pigmentation is governed by a single major locus, while metallic mottling is more complex. I presented preliminary results from this work at Evolution 2026 in Cleveland, Ohio.
 
 ## Chapter 3: How color develops
 *How and when does color emerge during development?*
