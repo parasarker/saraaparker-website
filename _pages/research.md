@@ -30,7 +30,7 @@ I am running a genome-wide association study with whole-genome sequencing of bee
 ## Chapter 3: How color develops
 *How and when does color emerge during development?*
 
-Using RNA sequencing of elytra (hardened forewings) from different color morphs across developmental time points, from pupa to mature adult, I am identifying genes that are differentially expressed as pigment and structural color develop, including genes involved in pigment synthesis and transport. Because *pannier*, a well-known color-patterning gene in ladybird beetles, appears to be absent from the *C. alternans* genome, this work may reveal new genetic routes to color pattern in beetles.
+Using RNA sequencing of elytra (hardened forewings) from different color morphs across developmental time points, from pupa to mature adult, I am identifying genes that are differentially expressed as pigment and structural color develop, including genes involved in pigment synthesis and transport.
 
 ## Previous research
 
