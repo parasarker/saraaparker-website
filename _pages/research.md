@@ -22,10 +22,15 @@ Using behavioral trials with beetles from Gamboa, Panamá, I compared courtship 
 
 I am running a genome-wide association study with whole-genome sequencing of beetles collected along an urban-to-rural gradient in Massachusetts, paired with standardized imaging and automated color-pattern analysis. Preliminary results point to several genomic regions associated with color, and controlled crosses suggest that black versus brown pigmentation is governed by a single major locus, while metallic mottling is more complex. I presented preliminary results from this work at Evolution 2026 in Cleveland, Ohio.
 
+<figure class="sp-figure">
+  <a href="{{ site.baseurl }}/files/Parker_Evolution2026_poster.pdf" target="_blank" rel="noopener"><img src="{{ site.baseurl }}/images/research/evolution2026-poster.jpg" alt="Evolution 2026 poster: All that glitters is genomic? Whole-genome sequencing insights into structural and pigmentary color variation in the mottled tortoise beetle, Deloyala guttata"></a>
+  <figcaption>My Evolution 2026 poster. <a href="{{ site.baseurl }}/files/Parker_Evolution2026_poster.pdf" target="_blank" rel="noopener">Open the full PDF</a>.</figcaption>
+</figure>
+
 ## Chapter 3: How color develops
 *How and when does color emerge during development?*
 
-Using RNA sequencing of elytra (hardened forewings) across developmental time points, from pupa to mature adult, I am identifying the genes switched on as color forms, with the goal of connecting genotype to phenotype.
+Using RNA sequencing of elytra (hardened forewings) from different color morphs across developmental time points, from pupa to mature adult, I am identifying genes that are differentially expressed as pigment and structural color develop, including genes involved in pigment synthesis and transport. Because *pannier*, a well-known color-patterning gene in ladybird beetles, appears to be absent from the *C. alternans* genome, this work may reveal new genetic routes to color pattern in beetles.
 
 ## Previous research
 
