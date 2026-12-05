@@ -22,17 +22,39 @@ Beyond my doctorate, I hope to lead an independent research program investigatin
   <a href="{{ site.baseurl }}/images/gallery/dissecting.jpg" data-caption="Dissecting under the microscope. Photo by Zoe Nelson-Barkan."><img src="{{ site.baseurl }}/images/gallery/dissecting-thumb.jpg" alt="Gloved hands dissecting a specimen under a microscope" loading="lazy"></a>
 </div>
 
-<div class="sp-lightbox" hidden><figure><img alt=""><figcaption></figcaption></figure></div>
+<div class="sp-lightbox" hidden>
+  <button class="sp-lb-btn sp-lb-close" type="button" aria-label="Close">×</button>
+  <button class="sp-lb-btn sp-lb-prev" type="button" aria-label="Previous photo">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="sp-lb-btn sp-lb-next" type="button" aria-label="Next photo">›</button>
+</div>
 
 <script>
 (function () {
   var box = document.querySelector('.sp-lightbox'), img = box.querySelector('img'), cap = box.querySelector('figcaption');
-  document.querySelectorAll('.sp-gallery a').forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      e.preventDefault(); img.src = a.href; img.alt = a.querySelector('img').alt; cap.textContent = a.dataset.caption; box.hidden = false;
-    });
+  var links = Array.prototype.slice.call(document.querySelectorAll('.sp-gallery a')), i = 0;
+  function show(n) {
+    i = (n + links.length) % links.length; var a = links[i];
+    img.src = a.href; img.alt = a.querySelector('img').alt;
+    cap.textContent = a.dataset.caption + '  (' + (i + 1) + ' / ' + links.length + ')';
+    box.hidden = false;
+  }
+  links.forEach(function (a, n) { a.addEventListener('click', function (e) { e.preventDefault(); show(n); }); });
+  box.querySelector('.sp-lb-prev').addEventListener('click', function (e) { e.stopPropagation(); show(i - 1); });
+  box.querySelector('.sp-lb-next').addEventListener('click', function (e) { e.stopPropagation(); show(i + 1); });
+  box.querySelector('.sp-lb-close').addEventListener('click', function () { box.hidden = true; });
+  box.addEventListener('click', function (e) { if (e.target === box) box.hidden = true; });
+  document.addEventListener('keydown', function (e) {
+    if (box.hidden) return;
+    if (e.key === 'Escape') box.hidden = true;
+    if (e.key === 'ArrowLeft') show(i - 1);
+    if (e.key === 'ArrowRight') show(i + 1);
   });
-  box.addEventListener('click', function () { box.hidden = true; });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') box.hidden = true; });
+  var x0 = null;
+  box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener('touchend', function (e) {
+    if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1));
+  });
 })();
 </script>
