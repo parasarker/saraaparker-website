@@ -7,24 +7,22 @@ author_profile: true
 
 Tortoise beetles (Cassidinae) vary dramatically in pigment-based color, structural color, and pattern, sometimes within a single species. My dissertation asks how those differences arise and why they persist, connecting genomics, development, and behavior.
 
-## Genomic architecture of color
-I use whole-genome sequencing and genome-wide association in the mottled tortoise beetle, *Deloyala guttata*, together with controlled crosses, to find the loci behind its color and pattern morphs.
+## Chapter 1: Mating and color
+*How does mating behavior maintain color variation in* Chelymorpha alternans*?*
 
-<div class="sp-morphs">
-  <figure><img src="{{ site.baseurl }}/images/research/dguttata-black-mottled.png" alt="Illustration of a black, mottled Deloyala guttata"><figcaption>Black, mottled</figcaption></figure>
-  <figure><img src="{{ site.baseurl }}/images/research/dguttata-black-solid.png" alt="Illustration of a solid black Deloyala guttata"><figcaption>Black, solid</figcaption></figure>
-  <figure><img src="{{ site.baseurl }}/images/research/dguttata-brown-mottled.png" alt="Illustration of a brown, mottled Deloyala guttata"><figcaption>Brown, mottled</figcaption></figure>
-  <figure><img src="{{ site.baseurl }}/images/research/dguttata-brown-solid.png" alt="Illustration of a solid brown Deloyala guttata"><figcaption>Brown, solid</figcaption></figure>
-</div>
-<p class="sp-figure"><small>The four color morphs of <i>D. guttata</i>. Illustrations by Sara A. Parker.</small></p>
+Using behavioral trials with beetles from Gamboa, Panamá, I compared courtship in pairs of the same versus different color morphs. Beetles mated randomly with respect to color, and mating success was instead tied to a greater diversity of courtship behaviors. Unexpectedly, same-morph pairs copulated about eight times longer than mixed pairs, suggesting that sexual selection may act cryptically, after mating begins. [Read the paper]({{ site.baseurl }}/publications/).
 
-## Color and mating
-In *Chelymorpha alternans*, I study whether color shapes mate choice and reproductive behavior.
+<!-- FIGURE: paper figure goes here -->
 
-<figure class="sp-figure">
-  <img src="{{ site.baseurl }}/images/research/calternans-life-cycle.jpg" alt="The life cycle of Chelymorpha alternans on its morning glory host plant, from eggs and larvae to adults of several color morphs">
-  <figcaption>The life cycle of <i>C. alternans</i> on its morning glory host plant, from my StoryMap project.</figcaption>
-</figure>
+## Chapter 2: The genomic architecture of color
+*What genes underlie pigment and structural color in* Deloyala guttata*?*
+
+I am running a genome-wide association study with whole-genome sequencing of beetles collected along an urban-to-rural gradient in Massachusetts, paired with standardized imaging and automated color-pattern analysis. Preliminary results point to several genomic regions associated with color, and controlled crosses suggest that black versus brown pigmentation is governed by a single major locus, while metallic mottling is more complex.
+
+## Chapter 3: How color develops
+*How and when does color emerge during development?*
+
+Using RNA sequencing of elytra (hardened forewings) across developmental time points, from pupa to mature adult, I am identifying the genes switched on as color forms, with the goal of connecting genotype to phenotype.
 
 ## Previous research
 
