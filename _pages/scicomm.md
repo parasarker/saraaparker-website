@@ -17,7 +17,7 @@ I love helping people see the wonder I see in the natural world. Here's some of 
     <span class="sp-video-play" aria-hidden="true">▶</span>
   </button>
 </div>
-<p><small>Photo by Zuzu Jansen.</small></p>
+<p><small>At the Arnold Arboretum. Photo by Zuzu Jansen.</small></p>
 
 <script>
 document.querySelectorAll('.sp-yt').forEach(function (el) {
