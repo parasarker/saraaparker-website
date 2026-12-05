@@ -35,7 +35,7 @@ document.querySelectorAll('.sp-yt').forEach(function (el) {
   <figure><img src="{{ site.baseurl }}/images/research/dguttata-brown-mottled.png" alt="Illustration of a brown, mottled Deloyala guttata"><figcaption>Brown, mottled</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/images/research/dguttata-brown-solid.png" alt="Illustration of a solid brown Deloyala guttata"><figcaption>Brown, solid</figcaption></figure>
 </div>
-<p><small>The four color morphs of the mottled tortoise beetle, <i>Deloyala guttata</i>. Digital illustrations.</small></p>
+<p><small>The four color morphs of the mottled tortoise beetle, <i>Deloyala guttata</i>. Digital illustrations by me in Adobe Illustrator.</small></p>
 
 ## Digital storytelling
 
