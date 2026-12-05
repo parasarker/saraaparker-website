@@ -26,13 +26,13 @@ An interactive, image-rich StoryMap that follows a tortoise beetle through its l
   <a href="https://github.com/parasarker/CAlt_StoryMap"><img src="{{ site.baseurl }}/images/research/calternans-life-cycle.jpg" alt="The life cycle of Chelymorpha alternans on its morning glory host plant"></a>
 </figure>
 
-## Audio
+## Video
 
-**Insectables podcast: The Emerald Cockroach Wasp** (June 2023)
+**Living Jewels: The Colors Behind Tortoise Beetles** (2026)
 
-<a class="sp-play" href="https://www.youtube.com/watch?v=0P_xGbD5GcM" target="_blank" rel="noopener">
+<a class="sp-play" href="https://www.youtube.com/watch?v=5Aef-lqdsog" target="_blank" rel="noopener">
   <span class="sp-play-icon" aria-hidden="true">▶</span>
-  <span><span class="sp-play-title">The Emerald Cockroach Wasp</span><span class="sp-play-sub">Insectables podcast · Listen on YouTube</span></span>
+  <span><span class="sp-play-title">Living Jewels: The Colors Behind Tortoise Beetles</span><span class="sp-play-sub">Watch on YouTube</span></span>
 </a>
 
 ## Writing
