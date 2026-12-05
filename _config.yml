@@ -13,9 +13,9 @@ title                    : "Sara A. Parker"
 title_separator          : "-"
 name                     : &name "Sara A. Parker"
 description              : &description "Evolutionary biologist studying the genomic and developmental origins of color and pattern diversity in tortoise beetles."
-url                      : https://parasarker.github.io
+url                      : https://saraaparker.com
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
-baseurl                  : "/saraaparker-website" # the subpath of your site, e.g. "/blog"
+baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "parasarker/saraaparker-website"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
