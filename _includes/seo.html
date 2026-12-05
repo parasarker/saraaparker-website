@@ -108,13 +108,6 @@ Twitter username (site.twitter.username), matching upstream behavior.
   <link rel="next" href="{{ paginator.next_page_path | prepend: seo_url }}">
 {% endif %}
 
-",
-      "name" : {{ site.social.name | default: site.name | append: "" | jsonify | replace: "<", '\u003c' }},
-      "url" : {{ seo_url | jsonify }},
-      "sameAs" : {{ site.social.links | jsonify }}
-    }
-  </script>
-{% endif %}
 
 {% if site.google_site_verification %}
   <meta name="google-site-verification" content="{{ site.google_site_verification }}" />
