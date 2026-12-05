@@ -1,0 +1,11 @@
+# Each row is a slider on the Publications & Presentations page.
+# To add an item: put the PDF in files/portfolio/ and a preview image in images/portfolio/.
+- title: Posters
+  items:
+    - title: "All that glitters is genomic?"
+      caption: "Evolution 2026, Cleveland, OH"
+      image: evolution2026-poster.jpg
+      file: /files/Parker_Evolution2026_poster.pdf
+- title: Class presentations
+  intro: "Examples of how I design presentations, mostly from paper discussions in graduate courses."
+  items: []
