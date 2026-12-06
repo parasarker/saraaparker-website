@@ -172,6 +172,6 @@ body { padding-bottom: 2.2em; }
 
 /* Mobile headshot: twice as large, thinner orchid outline */
 @media screen and (max-width: 1023px) {
-  .author__avatar { width: 96px !important; min-width: 96px; }
+  .author__avatar { width: 80px !important; min-width: 80px; }
   .author__avatar img { border-width: 2px !important; border-radius: 999px 999px 8px 8px !important; }
 }
