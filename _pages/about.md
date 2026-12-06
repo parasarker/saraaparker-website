@@ -16,10 +16,10 @@ Beyond my doctorate, I hope to lead an independent research program investigatin
 <div class="sp-gallery">
   <a href="{{ site.baseurl }}/images/gallery/field-collecting.jpg" data-caption="Collecting beetles at the Arnold Arboretum. Photo by Zuzu Jansen."><img src="{{ site.baseurl }}/images/gallery/field-collecting-thumb.jpg" alt="Sara crouching in tall greenery collecting beetles into a tube" loading="lazy"></a>
   <a href="{{ site.baseurl }}/images/gallery/bench.jpg" data-caption="At the lab bench. Photo by Zoe Nelson-Barkan."><img src="{{ site.baseurl }}/images/gallery/bench-thumb.jpg" alt="Sara pipetting at a lab bench wearing pink headphones" loading="lazy"></a>
-  <a href="{{ site.baseurl }}/images/gallery/beetles-mating.jpg" data-caption="A mating pair of tortoise beetles at the Arnold Arboretum. Photo by Zuzu Jansen."><img src="{{ site.baseurl }}/images/gallery/beetles-mating-thumb.jpg" alt="A mating pair of metallic gold tortoise beetles on a leaf" loading="lazy"></a>
+  <a href="{{ site.baseurl }}/images/gallery/beetles-mating.jpg" data-caption="A mating pair of golden tortoise beetles, <i>Charidotella sexpunctata</i>, at the Arnold Arboretum. Photo by Zuzu Jansen."><img src="{{ site.baseurl }}/images/gallery/beetles-mating-thumb.jpg" alt="A mating pair of golden tortoise beetles, Charidotella sexpunctata, on a leaf" loading="lazy"></a>
   <a href="{{ site.baseurl }}/images/gallery/field-selfie.jpg" data-caption="Morning at a field site. Photo by Sara A. Parker."><img src="{{ site.baseurl }}/images/gallery/field-selfie-thumb.jpg" alt="Sara smiling at a sunny field site holding a collection tube" loading="lazy"></a>
   <a href="{{ site.baseurl }}/images/gallery/imaging.jpg" data-caption="Imaging a beetle. Photo by Zoe Nelson-Barkan."><img src="{{ site.baseurl }}/images/gallery/imaging-thumb.jpg" alt="Sara pointing at a beetle image on a computer screen beside a microscope" loading="lazy"></a>
-  <a href="{{ site.baseurl }}/images/gallery/beetles-on-leaf.jpg" data-caption="Tortoise beetles on their host plant. Photo by Sara A. Parker."><img src="{{ site.baseurl }}/images/gallery/beetles-on-leaf-thumb.jpg" alt="Black and gold tortoise beetles on a leaf full of feeding holes" loading="lazy"></a>
+  <a href="{{ site.baseurl }}/images/gallery/beetles-on-leaf.jpg" data-caption="Mottled tortoise beetles, <i>Deloyala guttata</i>, on their host plant. Photo by Sara A. Parker."><img src="{{ site.baseurl }}/images/gallery/beetles-on-leaf-thumb.jpg" alt="Mottled tortoise beetles, Deloyala guttata, on a leaf full of feeding holes" loading="lazy"></a>
   <a href="{{ site.baseurl }}/images/gallery/outreach.jpg" data-caption="Sharing beetles with young naturalists at the Arnold Arboretum. Photo by Zuzu Jansen."><img src="{{ site.baseurl }}/images/gallery/outreach-thumb.jpg" alt="Sara showing a beetle to kids holding clipboards" loading="lazy"></a>
   <a href="{{ site.baseurl }}/images/gallery/dissecting.jpg" data-caption="Dissecting under the microscope. Photo by Zoe Nelson-Barkan."><img src="{{ site.baseurl }}/images/gallery/dissecting-thumb.jpg" alt="Gloved hands dissecting a specimen under a microscope" loading="lazy"></a>
 </div>
@@ -38,7 +38,7 @@ Beyond my doctorate, I hope to lead an independent research program investigatin
   function show(n) {
     i = (n + links.length) % links.length; var a = links[i];
     img.src = a.href; img.alt = a.querySelector('img').alt;
-    cap.textContent = a.dataset.caption + '  (' + (i + 1) + ' / ' + links.length + ')';
+    cap.innerHTML = a.dataset.caption + ' (' + (i + 1) + ' / ' + links.length + ')';
     box.hidden = false;
   }
   links.forEach(function (a, n) { a.addEventListener('click', function (e) { e.preventDefault(); show(n); }); });
