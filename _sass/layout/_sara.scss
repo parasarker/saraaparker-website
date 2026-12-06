@@ -169,3 +169,9 @@ body { padding-bottom: 2.2em; }
 .sp-slider-btn { position: absolute; top: 40%; transform: translateY(-50%); z-index: 2; width: 2em; height: 2em; border-radius: 999px;
   border: 1px solid $sp-line; background: $sp-bg; color: $sp-accent; font-size: 1.2em; line-height: 1; cursor: pointer; }
 .sp-prev { left: -0.8em; } .sp-next { right: -0.8em; }
+
+/* Mobile headshot: twice as large, thinner orchid outline */
+@media screen and (max-width: 1023px) {
+  .author__avatar { width: 72px !important; }
+  .author__avatar img { border-width: 2px !important; border-radius: 999px 999px 8px 8px !important; }
+}
